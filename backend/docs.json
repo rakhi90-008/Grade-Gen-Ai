@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password from Settings > Security. Click reset password and confirm via email verification."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refund requests must be submitted within 7 days of purchase through the billing section."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "Users may delete accounts from Profile Settings under Privacy."
+  },
+  {
+    "title": "Subscription Upgrade",
+    "content": "Users can upgrade subscription plans from the Billing dashboard."
+  },
+  {
+    "title": "Two Factor Authentication",
+    "content": "Enable two factor authentication from Security settings using an authenticator app."
+  }
+]
