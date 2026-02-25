@@ -185,8 +185,14 @@ npm run dev
 
 Open:
 
+<<<<<<< HEAD
 http://localhost:5173
 🔌 API Documentation
+=======
+
+Api key:5f254c14-795a-463a-b1c9-ac15d5ca469b
+
+>>>>>>> af3cc44 (railway start script added)
 POST /api/chat
 Request
 {
